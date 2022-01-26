@@ -1,5 +1,3 @@
-Below you can find all avaible commands along with their required arguments.
-
 **Please be aware that Ariadne will only support slash commands in the future. [Check out the Discord Blog](https://discord.com/blog/slash-commands-are-here)**
 
 Ariadnes commands are split up into multiple categories: [`Configuration`](https://github.com/ariadnabot/Ariadne-FAQ/wiki/Commands#configuration), [`Star Conflict`](https://github.com/ariadnabot/Ariadne-FAQ/wiki/Commands#star-conflict), [`Utility`](https://github.com/ariadnabot/Ariadne-FAQ/wiki/Commands#utility)
