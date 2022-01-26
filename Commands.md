@@ -1,10 +1,14 @@
 # Commands
 ## Below you can find all avaible commands along with their required arguments.
 
+**Please be aware that Ariadne will only support slash commands in the future. [Check out the Discord Blog](https://discord.com/blog/slash-commands-are-here)**
+
+Ariadnes commands are split up into multiple categories: `Configuration`, `Star Conflict`, `Utility`
+
+***
+
 ### Configuration
 You can configure the bot by using the configuration command.
-
-**Please be aware that Ariadne will only support slash commands in the future. [Check out the Discord Blog](https://discord.com/blog/slash-commands-are-here)**
 
 **`/configuration view`** - View your current configuration.
 
