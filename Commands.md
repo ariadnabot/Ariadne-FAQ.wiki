@@ -13,7 +13,7 @@ You can configure the bot by using the configuration command.
 
 Ariadne uses the moment.js module -> [Click here](https://github.com/ariadnabot/moment-timezones/blob/main/timeZones.js) to see all supported timezones.
 
-**If you don't set this (unless you actually live in a country with the utc time) there will be notifications in the wrong time.**
+**If you don't set this (unless you actually live in a country with the utc time) there will be notifications at the wrong time.**
 
 **`/configuration gamenick [nickname]`** - Tell the bot your ingame name. This has currently no real use but it will be used in the future.
 
