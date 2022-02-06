@@ -18,14 +18,14 @@ Ariadne uses the moment.js module -> [Click here](https://github.com/ariadnabot/
 **`/configuration gamenick [nickname]`** - Tell the bot your ingame name. This has currently no real use but it will be used in the future.
 
 
-**`/configuration language [language]`** - Ariadne support the following languages:
+**`/configuration language [language]`** - Ariadne supports the following languages:
 * en-US
 * fr-FR
 * ru-RU
 
 **Found a translation error. Help us! Read more here:** [Translating Ariadne](https://github.com/ariadnabot/locales)
 
-**`/configuration excludedhours [event] [hours]`** - Tired of getting useless notifications when you sleep or work? Exclude certain hours, Ariadne won't send you messages within these hours. This can be done for each event independently. **This is a planned feature and not usable right now.**
+**`/configuration hours [Include/Exclude] [event] [hours]`** - Tired of getting useless notifications when you sleep or work? Exclude certain hours, Ariadne won't send you messages within these hours. This can be done for each event independently.
 
 **`/configuration events [action] [events]`** - Disable certain notifications e.g for Brawls, Portals, etc.
 
