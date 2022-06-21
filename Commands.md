@@ -3,6 +3,7 @@
 Ariadnes commands are split up into multiple categories: [`Configuration`](https://github.com/ariadnabot/Ariadne-FAQ/wiki/Commands#configuration), [`Star Conflict`](https://github.com/ariadnabot/Ariadne-FAQ/wiki/Commands#star-conflict), [`Utility`](https://github.com/ariadnabot/Ariadne-FAQ/wiki/Commands#utility)
 
 ***
+# Warning! THese commands have been updated in the rewrite. This wiki is not updated yet!
 
 ### Configuration
 You can configure the bot by using the configuration command.
