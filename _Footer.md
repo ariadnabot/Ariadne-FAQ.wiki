@@ -1,1 +1,1 @@
-2020-2022 The Ariadne Project
+2020-2022 © The Ariadne Project
