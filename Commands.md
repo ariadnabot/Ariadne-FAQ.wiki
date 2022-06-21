@@ -5,9 +5,9 @@ Ariadnes commands are split up into multiple categories: [`Configuration`](https
 ***
 
 ### Configuration
----
-#### You can configure the bot by using the configuration command (`/config`). This command has various subcommands which are listed below.\n
----
+
+**You can configure the bot by using the configuration command (`/config`). This command has various subcommands which are listed below.**
+
 
 **`/config view`** - View your current configuration.
 
@@ -55,7 +55,7 @@ Exclude certain hours, Ariadne won't send you messages within these hours. This 
 Types: 
 * PVP
 * PVE
-* FULL (everything: PVP + PVE)
+* FULL (everything: PVP + PVE + CooP)
 * Image (Transforms the data in an image in combination with historic data for some extra ... I dunno)
 
 ***
