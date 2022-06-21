@@ -1,4 +1,4 @@
-![Avatar](https://cdn.discordapp.com/avatars/870374234671710258/eaf18475806bc54e0b73155d6d61b12b.webp?size=512)
+![Avatar](https://cdn.discordapp.com/avatars/881101583184719932/eaf18475806bc54e0b73155d6d61b12b.webp?size=512)
 # **Welcome to the Ariadne-FAQ wiki!**
 
 Here you can find a setup guides and trouble shooting solutions aswell.
