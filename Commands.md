@@ -56,7 +56,7 @@ Types:
 * PVP
 * PVE
 * FULL (everything: PVP + PVE + CooP)
-* Image (Transforms the data in an image in combination with historic data for some extra ... I dunno)
+* Image (Transforms the data in an image in combination with historic data for some extra flex)
 
 ***
 
