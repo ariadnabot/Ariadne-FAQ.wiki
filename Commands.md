@@ -31,9 +31,11 @@ Ariadnes commands are split up into multiple categories: [`Configuration`](https
 Exclude certain hours, Ariadne won't send you messages within these hours. This can be done for each event independently.
 
 
-**`/configuration hours include [game_mode] [hours]`** - Include certain hours again. You will receive notifications for the specified game mode in these hours again. 
+**`/config hours include [game_mode] [hours]`** - Include certain hours again. You will receive notifications for the specified game mode in these hours again. 
 
-**`/configuration hours exclude [game_mode] [hours]`** - Exclude certain hours again. You **`won't`** receive notifications for the specified game mode in these hours again. 
+**`/config hours exclude [game_mode] [hours]`** - Exclude certain hours again. You **`won't`** receive notifications for the specified game mode in these hours again. 
+
+**`/config hours reset`** - If you messed it up and are too lazy to include and exclude certain hours again. Be aware this deletes **every** set hours for every gamemode.
 
 **`/configuration events [action] [events]`** - Disable certain notifications e.g for Brawls, Portals, etc.
 
