@@ -62,6 +62,14 @@ Types:
 * FULL (everything: PVP + PVE + CooP)
 * Image (Transforms the data in an image in combination with historic data for some extra flex)
 
+**`/register guest`** - Register as guest.
+
+**`/register player [username] [uid]`** - Register as star conflict player.
+
+❗ **`/delete`** - Delete your account.
+
+
+
 ***
 
 ### Utility
