@@ -29,7 +29,8 @@ Commands which reset the configuration or parts of it are marked with ❗. Use w
 
 
 **Found a translation error? Help us! Read more here:** [Translating Ariadne](https://github.com/ariadnabot/locales)
-#### **Tired of getting useless notifications when you sleep or work?**
+
+**Tired of getting useless notifications when you sleep or work?**
 Exclude certain hours, Ariadne won't send you messages within these hours. This can be done for each event independently.
 
 
