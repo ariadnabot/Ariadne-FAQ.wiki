@@ -91,6 +91,7 @@ Types:
 
 - every `/configuration` command -> is `/config` now
 
-- hours command
+- `/configuration excludedhours [event] [hours]` - Tired of getting useless notifications when you sleep or work? Exclude certain hours, Ariadne won't send you messages within these hours. This can be done for each event independently. This is a planned feature and not usable right now.
+-> That's useable since a long time lmao
 
 - **`/configuration events [action] [events]`** - Disable certain notifications e.g for Brawls, Portals, etc.
