@@ -39,9 +39,8 @@ Exclude certain hours, Ariadne won't send you messages within these hours. This 
 
 ❗ **`/config hours reset`** - If you messed it up and are too lazy to include and exclude certain hours again. Be aware this deletes **every** set hours for every gamemode.
 
-**`/configuration events [action] [events]`** - Disable certain notifications e.g for Brawls, Portals, etc.
-
-
+**`/config game_mode enable [game_mode]`** - Enable notifications for the game_mode e.g for Brawls, Portals, etc.
+**`/config game_mode disable [game_mode]`** - Disable notifications for the game_mode e.g for Brawls, Portals, etc.
 ***
 ### Star Conflict
 
@@ -85,3 +84,13 @@ Types:
 **`/report [actual_behavior] [expected_behavior]`** - Report an error. A quick and dirty implemention only. Please use the [support server](https://discord.gg/QXNDzHCRq8).
 
 ***
+
+***
+
+### Deprecated after version beta-0.9.0.4
+
+- every `/configuration` command -> is `/config` now
+
+- hours command
+
+- **`/configuration events [action] [events]`** - Disable certain notifications e.g for Brawls, Portals, etc.
