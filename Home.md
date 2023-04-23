@@ -1,6 +1,4 @@
-![Avatar](https://cdn.discordapp.com/avatars/881101583184719932/e5407ee15bf1b531e36af68a330ce7bf.webp?size=512)
-
-# The Ariadne Project Dokumentation
+# The Ariadne Project Documentation
 
 ***
 
